@@ -1,0 +1,1 @@
+"""Scoped optional Redis cache."""

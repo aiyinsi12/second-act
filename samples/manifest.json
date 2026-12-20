@@ -1,0 +1,17 @@
+{
+  "faq_file": "faq.csv",
+  "materials": [
+    {
+      "file": "ai-learning-path.md",
+      "name": "ActFrist AI应用学习路线",
+      "subject": "ai",
+      "kind": "markdown"
+    },
+    {
+      "file": "ai-foundations.pdf",
+      "name": "ActFrist AI基础与RAG入门",
+      "subject": "ai",
+      "kind": "pdf"
+    }
+  ]
+}

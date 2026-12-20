@@ -1,0 +1,7 @@
+# Optional DaoCloud acceleration for the two quay.io images.
+# Use with: docker compose -f docker-compose.yml -f docker-compose.mirror.yml ...
+services:
+  etcd:
+    image: quay.m.daocloud.io/coreos/etcd:v3.5.18
+  minio:
+    image: quay.m.daocloud.io/minio/minio:RELEASE.2025-04-22T22-12-26Z
