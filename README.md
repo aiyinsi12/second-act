@@ -114,3 +114,17 @@ npm --prefix frontend test
 - `scripts`：环境初始化、进程管理、数据迁移与离线数据工具。
 - `samples`：初始化导入及测试使用的示例数据。
 - `models\bert_query_classifier`：随项目提供的已训练分类权重及配套分词器。
+
+## 延伸阅读与学习资源
+
+### 核心参考项目
+
+- [DeerFlow 2.0](https://github.com/bytedance/deer-flow.git)
+- [OpenSandbox](https://github.com/opensandbox-group/OpenSandbox.git)
+
+### 加餐资源
+
+1. [Hello Agent](https://github.com/datawhalechina/how-agentic.git)
+2. [Learn-Claude-Code：Harness + Loop](https://github.com/shareAI-lab/learn-claude-code)
+3. [PI-Agent](https://dg-ai-notes.pages.dev/modules/ch01-overview/)
+4. [Mattpocock Skills 中英文工程范式](https://github.com/vinvcn/mattpocock-skills-zh-CN)
